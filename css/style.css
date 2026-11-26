@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Source Sans Pro", sans-serif;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 414px;
+  padding: 20px 0;
+  align-items: center;
+  margin: 0 auto;
+}
+
+nav,
+ul {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  gap: 20px;
+  align-items: center;
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.heading {
+  font-size: 2.2rem;
+  width: 90%;
+}
+
+/* Flip only the background image */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../images/mobile-hero.png");
+  background-size: cover;
+  background-position: center 100%;
+  background-repeat: no-repeat;
+  transform: scaleX(-1);
+  z-index: -1;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: relative;
+  width: 100%;
+  height: 350px;
+  color: white;
+  padding: 0 30px 40px 30px;
+  font-size: 20px;
+}
+
+.logo {
+  width: 30px;
+}
+
+.p {
+  margin-left: -10px;
+}
+
+/* ---------- BLOG CARDS (mobile first) ---------- */
+
+.section {
+  width: 414px;
+  margin: 0 auto;
+}
+
+.blog {
+  display: flex;
+  flex-direction: column;
+  margin: 30px 15px;
+}
+
+.blog-image {
+  display: block;
+  width: 100%; /* fills the card instead of fixed 414px */
+  height: 270px;
+  object-fit: cover; /* crops instead of stretching */
+}
+
+.blog-text {
+  font-size: 0.9rem;
+  padding: 20px 0;
+  width: 100%; /* was 414px */
+}
+
+.blog-name {
+  margin: 10px 0;
+}
+
+p {
+  font-size: 1.2rem;
+}
+
+.date {
+  margin: 2px 0;
+  font-size: 0.9rem;
+}
+
+/* ---------- TABLET: 2 columns ---------- */
+
+@media screen and (min-width: 600px) {
+  .section {
+    width: 90%;
+    max-width: 1024px;
+  }
+
+  #content {
+    display: grid;
+    width: 90%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px 5px; /* row gap | column gap */
+    padding: 80px 0;
+    margin: 0 auto;
+  }
+
+  .blog {
+    margin: 0; /* grid gap handles spacing */
+  }
+}
+
+/* ---------- DESKTOP: 3 columns ---------- */
+
+@media (min-width: 1087px) {
+  header {
+    width: 90%;
+    font-size: 22px;
+  }
+
+  ul {
+    gap: 50px;
+  }
+
+  .hero::before {
+    background-position: center 73%;
+  }
+
+  .hero {
+    height: 63vh;
+    padding: 100px;
+    width: 100%;
+  }
+
+  .heading {
+    margin: 10px 0;
+    font-size: 3rem;
+  }
+
+  .pra {
+    font-size: 1.5rem;
+    width: 50%;
+  }
+
+  .section {
+    max-width: 1024px;
+  }
+
+  #content {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .blog-text {
+    padding: 15px 0 20px 0;
+  }
+
+  .blog-text p {
+    font-size: 1.2rem; /* smaller text to match the screenshot */
+  }
+  .date {
+    font-size: 20px;
+  }
+
+  .blog {
+    width: 95%;
+    margin: 0 auto;
+  }
+}
