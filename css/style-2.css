@@ -17,7 +17,7 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 25px 20px;
-  max-width: 414px;
+  width: 414px;
   margin: 0 auto;
 }
 
@@ -28,7 +28,7 @@ body {
   list-style: none;
   align-items: center;
   font-weight: bold;
-  gap: 30px;
+  gap: 20px;
 }
 
 .navbar {
@@ -40,9 +40,9 @@ a {
   color: black;
 }
 
-.hero-image {
+.hero-image2 {
   display: block;
-  width: 400px;
+  width: 414px;
   height: 200px;
   object-fit: cover;
   transform: scaleX(-1);
@@ -50,13 +50,12 @@ a {
   margin: 30px auto;
   object-position: 35% 70%;
 }
-
-p,
-h1,
-h2 {
+.date,
+.hero-title,
+.pra {
   display: flex;
   flex-direction: column;
-  max-width: 414px;
+  width: 414px;
   margin: 0 auto;
   padding: 8px 0;
 }
@@ -68,7 +67,6 @@ p {
 
 h1 {
   font-size: 35px;
-  margin: 0 30px;
 }
 
 h2 {
@@ -96,7 +94,7 @@ h2 {
   margin: 0 auto;
 }
 
-.blog {
+.blog2 {
   display: flex;
   flex-direction: column;
   margin: 30px 0;
@@ -121,5 +119,83 @@ h2 {
 
 .section-1 {
   margin: 0 auto;
-  max-width: 414px;
+  width: 414px;
+}
+
+.hero-title {
+  margin: 0 auto;
+}
+
+@media (min-width: 1087px) {
+  .main-header {
+    width: 90%;
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+  .article-content {
+    width: 80%;
+  }
+  .date {
+    font-size: 0.8rem;
+  }
+
+  .hero-image2 {
+    width: 1330px;
+    height: 588px;
+    top: 40px;
+    bottom: 53px;
+    border-radius: 3px;
+    rotate: -180;
+    margin: 30px auto;
+  }
+
+  .hero::before {
+    background-position: center 50%;
+  }
+
+  .hero {
+    height: 63vh;
+    padding: 40px;
+    width: 100%;
+  }
+
+  .heading {
+    margin: 10px 0;
+    font-size: 3rem;
+  }
+
+  .pra {
+    font-size: 1.2rem;
+    padding: 10px;
+    width: 75%;
+  }
+
+  #font {
+    font-size: 1.8rem;
+  }
+
+  .nav-links {
+    font-size: 1.2rem;
+  }
+}
+
+@media screen and (min-width: 600px) {
+  #recent-posts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 71%;
+    margin: 0 auto;
+  }
+
+  .blog2 {
+    width: 50%;
+  }
+
+  .recent-posts-title {
+    margin: 70px 0;
+  }
 }
