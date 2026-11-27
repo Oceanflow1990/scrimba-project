@@ -7,7 +7,7 @@ const recentPostsContainer = document.getElementById("recent-posts-container");
 const html = webData
   .map(function (data) {
     return `
-    <div class="blog2">
+    <div class="blog blogs blog2">
       <img src="${data.image}" alt="${data.name}" class="blog-image 
       blog-images blog-image2" />
       <div class="blog-text blog-texts blog-texts2">

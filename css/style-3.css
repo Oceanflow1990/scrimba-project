@@ -38,9 +38,15 @@ body {
   list-style: none;
 }
 
+a {
+  font-weight: 900;
+  color: black;
+}
+
 .nav-item,
 .site-title {
   font-weight: 600;
+  color: black;
 }
 
 a {
@@ -91,7 +97,7 @@ h1 {
   margin: 0 auto;
 }
 
-.blog-image2 {
+.blog-images {
   display: block;
   width: 414px;
   height: 270px;
@@ -113,4 +119,79 @@ h1 {
 
 .blog-name {
   margin: 10px 0;
+}
+
+@media (min-width: 1087px) {
+  .header {
+    width: 90%;
+    margin-bottom: 30px;
+  }
+  .hero-image {
+    display: inline-block;
+    width: 182px;
+    height: 182px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .hero-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px; /* control the space here */
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  p {
+    font-size: 1.1rem;
+  }
+
+  .hero-content,
+  .article-section,
+  .hero-title,
+  .hero-description {
+    width: 80%;
+  }
+
+  .article-section2 {
+    width: 70%;
+    margin: 40px auto;
+  }
+  #hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-images {
+    width: 1330px;
+    height: 588px;
+    top: 40px;
+    bottom: 53px;
+    border-radius: 3px;
+    rotate: -180;
+    margin: 30px auto;
+  }
+}
+
+@media screen and (min-width: 600px) {
+  #recent-posts-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 71%;
+    margin: 0 auto;
+  }
+
+  .blogs {
+    width: 50%;
+  }
+
+  .recent-posts-title {
+    margin: 70px 0;
+  }
+
+  .recent-posts-heading {
+    margin: 40px;
+    font-size: 2.2rem;
+  }
 }
